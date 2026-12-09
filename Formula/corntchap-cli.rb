@@ -7,23 +7,23 @@ class CorntchapCli < Formula
   # scripts/render-formula.sh rewrites this file from scripts/formula.rb.tpl; do not edit it by hand.
   on_macos do
     on_arm do
-      url "https://github.com/cratestack/corntchap/releases/download/v0.2.1/corntchap-cli-darwin-arm64.tar.gz"
-      sha256 "03d9a0bcab0af6e925d9431121b726d974b506eb30a549cedf8760ff5cd388b7"
+      url "https://github.com/cratestack/corntchap/releases/download/v0.3.0/corntchap-cli-darwin-arm64.tar.gz"
+      sha256 "855b40adf7bf0deb9ee8e55b9cd1170d97b237004c7d35162c2912d8e24749f9"
     end
     on_intel do
-      url "https://github.com/cratestack/corntchap/releases/download/v0.2.1/corntchap-cli-darwin-x86_64.tar.gz"
-      sha256 "551dbfbf850a16de7b6558ae8ac9d9149af6c34d73496ef673547040b152c5f2"
+      url "https://github.com/cratestack/corntchap/releases/download/v0.3.0/corntchap-cli-darwin-x86_64.tar.gz"
+      sha256 "7019ce858f125e130c62723c4101a63274aa3ff3e909b16f941cfd7714cfb850"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cratestack/corntchap/releases/download/v0.2.1/corntchap-cli-linux-aarch64.tar.gz"
-      sha256 "a7c260d6e2d916bc116fb3052804187399b5e12dc6f74d279af65739f50ef68b"
+      url "https://github.com/cratestack/corntchap/releases/download/v0.3.0/corntchap-cli-linux-aarch64.tar.gz"
+      sha256 "d83e175aebd91ce5da68ce0b7406aadbe50cd8a1a424aeec609c766cc07ebd75"
     end
     on_intel do
-      url "https://github.com/cratestack/corntchap/releases/download/v0.2.1/corntchap-cli-linux-x86_64.tar.gz"
-      sha256 "df11a1c282ea2eade6c5bcd8fa5b8c2a391d129b0bdbb99d07ac42603c87f93f"
+      url "https://github.com/cratestack/corntchap/releases/download/v0.3.0/corntchap-cli-linux-x86_64.tar.gz"
+      sha256 "bc81d13d112b853cc463c4c99c61040b162149ffceffab0b1c691aa309ad0acd"
     end
   end
 
